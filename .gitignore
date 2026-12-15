@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Données utilisateur et cache (on garde seulement les .gitkeep)
+data/uploads/*
+data/cache/*
+!data/uploads/.gitkeep
+!data/cache/.gitkeep
